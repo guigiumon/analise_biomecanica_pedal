@@ -1,11 +1,9 @@
+# venv e cache py
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
 
+# yolo
 *.pt
-
-*.avi
-*.mov
-*.mkv
